@@ -6,6 +6,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o *.zip
+      - name: Agregar Deepflix y Addon Latam
+        run: |
+          F=app/src/main/java/com/revo/addons/MainActivity.kt
+          grep -q '"Deepflix"' $F || sed -i 's|"TMDB" to "https://www.themoviedb.org/",|"Deepflix" to "https://stremio-addons.net/addons/deepflix",\n        "Addon Latam" to "https://addonlatampagina.duckdns.org",\n        &|' $F
+          grep -q '"Deepflix"' $F
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
