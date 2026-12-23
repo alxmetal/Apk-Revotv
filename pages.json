@@ -1,0 +1,32 @@
+[
+  {
+    "name": "TMDB",
+    "url": "https://www.themoviedb.org/",
+    "video": ""
+  },
+  {
+    "name": "SCPlus (catálogos)",
+    "url": "https://scplus.duckdns.org/",
+    "video": ""
+  },
+  {
+    "name": "Deepflix",
+    "url": "https://stremio-addons.net/addons/deepflix",
+    "video": ""
+  },
+  {
+    "name": "Addon Latam",
+    "url": "https://addonlatampagina.duckdns.org",
+    "video": ""
+  },
+  {
+    "name": "Catálogos de anime",
+    "url": "https://animee.stravo.site/configure",
+    "video": ""
+  },
+  {
+    "name": "Anime Kitsu",
+    "url": "https://stremio-addons.net/addons/anime-kitsu",
+    "video": ""
+  }
+]
