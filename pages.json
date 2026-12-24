@@ -20,9 +20,7 @@
     "video": "https://youtu.be/sIwGwVgUnoo"
   },
   {
-    "name": "Deepflix",
-    "url": "https://stremio-addons.net/addons/deepflix",
-    "video": ""
+    ,{"name": "Wlatino", "url": "https://stremio-addons.net/addons/wlatino", "video": ""}
   },
   {
     "name": "Catálogos de anime",
@@ -33,5 +31,10 @@
     "name": "Anime Kitsu",
     "url": "https://stremio-addons.net/addons/anime-kitsu",
     "video": "https://youtube.com/shorts/Si8UnEmZ-IU?feature=share"
+  },
+  {
+  "name": "Deepflix",
+    "url": "https://stremio-addons.net/addons/deepflix",
+    "video": ""
   }
-,{"name": "Wlatino", "url": "https://stremio-addons.net/addons/wlatino", "video": ""}]
+    ]
